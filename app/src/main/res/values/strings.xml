@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">Kartu Nama</string>
+    <string name="my_name">Fauzia Khaerani</string>
+    <string name="my_role">Android Developer Extraordinaire</string>
+    <string name="my_phone">+ 62 8815 1092 69</string>
+    <string name="my_tag">"@AndroidDev"</string>
+    <string name="my_email">fauzia.khaerani77@gmail.com</string>
+</resources>
